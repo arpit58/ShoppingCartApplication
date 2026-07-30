@@ -1,0 +1,8 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title headphonesDesc">
+  <title id="title">Headphones</title>
+  <desc id="headphonesDesc">A stylized headphones illustration</desc>
+  <rect width="200" height="200" rx="24" fill="#eef2ff" />
+  <path d="M60 82c0-22.091 17.909-40 40-40s40 17.909 40 40v18h12c6.627 0 12 5.373 12 12v28c0 6.627-5.373 12-12 12h-12v-42h-8v42H76v-42h-8v42H56c-6.627 0-12-5.373-12-12v-28c0-6.627 5.373-12 12-12h12V82z" fill="#334155" />
+  <rect x="120" y="116" width="18" height="32" rx="6" fill="#cbd5e1" />
+  <rect x="62" y="116" width="18" height="32" rx="6" fill="#cbd5e1" />
+</svg>
